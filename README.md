@@ -1,6 +1,6 @@
 # randomly-oriented-divisor-graphs
 
-This repository contains the source codes and data used for the simulations, regressions, and plots for the paper **[On the Largest Strongly Connected Component of Randomly Oriented Divisor Graphs](LINK TO PAPER TO BE FILLED IN LATER)**, by [Jihyung Kim](https://github.com/LoveLow-Global) and [Tristan Phillips](https://sites.google.com/site/tristanphillipsmath/home).
+This repository contains the source codes and data used for the simulations, regressions, and plots for the paper **[On the Largest Strongly Connected Component of Randomly Oriented Divisor Graphs](https://arxiv.org/abs/2604.05176)**, by [Jihyung Kim](https://github.com/LoveLow-Global) and [Tristan Phillips](https://sites.google.com/site/tristanphillipsmath/home).
 
 # Structure of the Repository
 
@@ -30,7 +30,7 @@ This repository contains the source codes and data used for the simulations, reg
 
 # Notes
 
-The paper can be found by clicking on [this link](LINK TO PAPER TO BE FILLED IN LATER).
+The paper can be found by clicking on [this link](https://arxiv.org/abs/2604.05176).
 
 As we did not set a random seed during the simulation process, the data outcomes may be slightly different if run again. However, we do not think this will alter the results in a meaningful way, as the simulations were run multiple times to reduce the variance due to randomness.
 
